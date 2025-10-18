@@ -1,6 +1,17 @@
-# Redis Learning Environment
+# Redis E-commerce Patterns
 
-A comprehensive Redis learning environment with Docker, Redis Insight dashboard, and practical examples from simple to complex data operations.
+Production-ready Redis patterns for e-commerce applications. This repository demonstrates how major e-commerce platforms like Amazon use Redis for session management, caching, inventory tracking, recommendations, and real-time analytics.
+
+## Architecture Overview
+
+This repository showcases Redis implementations for:
+- **Session Management**: User sessions and shopping carts
+- **Caching Layer**: Product catalogs and search results  
+- **Inventory Management**: Real-time stock tracking
+- **Recommendations**: User behavior and collaborative filtering
+- **Rate Limiting**: API security and fraud prevention
+- **Real-time Features**: Flash sales and notifications
+- **Analytics**: Performance metrics and conversion tracking
 
 ## Quick Start
 
@@ -18,41 +29,46 @@ This starts:
 pip install -r requirements.txt
 ```
 
-### 3. Run Demonstrations
+### 3. Run E-commerce Demonstrations
 
-#### Simple Operations (Strings, Counters, JSON)
+#### Core Redis Operations
 ```bash
 python3 simple_redis_operations.py
 ```
 
-#### Complex Data Structures (Hashes, Lists, Sets, Sorted Sets)
+#### Advanced Data Structures
 ```bash
 python3 complex_redis_operations.py
 ```
 
-#### Bulk Operations (Thousands of Records)
+#### Performance Testing
 ```bash
 python3 bulk_redis_operations.py
 ```
 
-## What You'll Learn
+#### **Production E-commerce Patterns (Main Focus)**
+```bash
+python3 ecommerce_redis_patterns.py
+```
 
-### Simple Operations
-- **String Operations**: Basic key-value storage, TTL (Time To Live)
-- **Counters**: Atomic increment/decrement operations
-- **JSON Storage**: Storing structured data as strings
+## E-commerce Patterns Implemented
 
-### Complex Data Structures
-- **Hashes**: Perfect for objects (user profiles, product details)
-- **Lists**: Activity feeds, task queues, recent items
-- **Sets**: Unique collections, tags, user interests
-- **Sorted Sets**: Leaderboards, rankings, time-based data
+### Session & User Management
+- **User Sessions**: Secure session storage with TTL
+- **Shopping Carts**: Persistent cart state across sessions
+- **User Preferences**: Personalization data storage
 
-### Performance & Scale
-- **Pipeline Operations**: Batch processing for better performance
-- **Indexing Patterns**: Secondary indexes using sets
-- **Query Performance**: Sub-millisecond response times
-- **Memory Efficiency**: Optimized data structures
+### Product & Catalog Management
+- **Product Caching**: High-performance product detail caching
+- **Search Results**: Optimized search result caching
+- **Inventory Tracking**: Real-time stock management with atomic operations
+- **Price Management**: Dynamic pricing with sorted sets
+
+### Recommendations & Analytics
+- **User Behavior Tracking**: Recently viewed, purchase history
+- **Collaborative Filtering**: "Users who bought this also bought"
+- **Popular Products**: Trending items and rankings
+- **Real-time Analytics**: Conversion funnels and performance metrics
 
 ## Redis Insight Dashboard
 
